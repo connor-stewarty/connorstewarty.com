@@ -37,13 +37,6 @@ change. Opinions here are mine, not my employer's.
 questions (answered from a knowledge base) and assign issues to, which it then
 works on and sends back for review.
 
-Is there a name for this? There isn't one settled term yet. You'll see
-**"AI teammates"**, **"digital coworkers"**, **"digital workers"**, and
-**"agentic teammates"**, and products like GitLab's Duo Agent Platform and
-Cognition's Devin ("AI software engineer") are in this space. The underlying
-pattern is usually called an **issue-to-merge-request** (or issue-to-PR)
-agent. I'll probably just say "agent coworker".
-
 ### Personally
 
 - A vibe-coded game: [Silk and Shrapnel](https://connorstewarty.itch.io/silk-and-shrapnel) on itch.io.
