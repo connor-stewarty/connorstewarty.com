@@ -20,3 +20,8 @@ way of giving some of that back.
 [:fontawesome-brands-x-twitter: X](https://x.com/connorstewarty){ .md-button }
 [:fontawesome-solid-envelope: Email](mailto:connorstewarty@gmail.com){ .md-button }
 </div>
+
+## More about me
+
+- [How to communicate with me](about/communication.md)
+- [My thoughts on AI](ai.md)

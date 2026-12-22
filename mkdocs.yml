@@ -14,6 +14,13 @@ theme:
     - navigation.footer
   custom_dir: overrides
 
+nav:
+  - Home: index.md
+  - Blog: blog/index.md
+  - About:
+      - How to communicate with me: about/communication.md
+      - My thoughts on AI: ai.md
+
 plugins:
   - search
   - blog
