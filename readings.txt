@@ -1,0 +1,4 @@
+# ClipKettle readings. One per line: date, a number from 0 to 100, then an optional note.
+# 0-19 It's joever, 20-39 Cooked, 40-59 Simmering, 60-79 Cooking, 80-100 So back
+# Lines starting with # are ignored. This file is public, notes included.
+# Example: 2026-12-25 72 He says this is the one

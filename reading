@@ -1,0 +1,13 @@
+#!/bin/sh
+# Usage: ./reading 72 "He says this is the one"
+set -eu
+cd "$(dirname "$0")"
+case "${1:-}" in ''|*[!0-9]*|????*) echo 'Usage: ./reading <0-100> ["note"]' >&2; exit 1;; esac
+[ "$1" -le 100 ] || { echo "The reading has to be from 0 to 100." >&2; exit 1; }
+git pull --quiet --ff-only
+value=$1; shift
+note=$(printf '%s' "$*" | tr '\n' ' ')
+printf '%s %s %s\n' "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$value" "$note" >> readings.txt
+git commit --quiet -m "Reading: $value" readings.txt
+git push --quiet
+echo "Saved $value. The site catches up within a few minutes."
